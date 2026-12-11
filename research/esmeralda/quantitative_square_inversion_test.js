@@ -28,10 +28,10 @@ function run(){
  const u=40000,d=4,eta=1,lem=200;
  const checks=[
  [u-400+d,u-lem], // square-index tail (n^(1-.01+delta))
- [Math.round(.71*u)+6*d,u-lem], // Type I
+ [Math.round(.71*u)+7*d,u-lem], // Type I
  [u-Math.round(.02*u)+d+Math.round(.003*u),u-lem], // Type II incl log boxes and b
- [u-5*d+2*d,u-eta], // small d and sum a,e
- [u-7*d+2*d,u-eta], // high frequencies
+ [u-6*d+3*d,u-eta], // small d and sum a,e
+ [u-8*d+3*d,u-eta], // high frequencies
  [u-lem+26*d,u-eta], // surviving modes
  [u-d+d/4,u-eta], // physical tail, prior to log
  [u-d,u-eta], // Euler restoration
