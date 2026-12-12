@@ -71,7 +71,7 @@ onde h livre de quadrados com m primos, p=P^-(h)>z, h sqrt(p)<=n+1, p<=exp(B_n/K
 No termo principal podemos retirar h sqrt(p)<=n+1. Denote u=log p/log n, v_i=log q_i/log n (m-1 outros primos em ordem). As coordenadas estão num compacto positivo graças ao suporte do peso. A equação (1.4) de Selberg 1949, por soma parcial, dá convergência fraca de sum 1/p delta_{log p/log n} para du/u em compactos positivos. Produtos das medidas e fronteiras lineares de medida zero justificam o limite; o peso dividido por log p converge uniformemente no compacto, e log(n+1)/log n->1. Primeiro n->infinito para alpha fixo, depois alpha sobe a 1/4. Daí
 
     limsup sup_Q O_{2m}/H <= 8 integral
-        [(2m-1)(rho_*-u)-sum_i(v_i-u)]_+ du/u prod_i(dv_i/v_i),
+        [(2m-1)(rho_*-u)-sum_i(v_i-u)]_+ du/u² prod_i(dv_i/v_i),
 
 sobre rho<=u<=rho_*, u<=v_1<=...<=v_{m-1}. Não se afirma uniformidade em rho variável ou m crescente. Para estimativa explícita, todos os denominadores são >=rho; ponha x_i=v_i-u, D=(2m-1)(rho_*-u). A integral de (D-sum x_i)_+ sobre x_i>=0 é D^m/m! por integração sucessiva (ou volumes de simplex), e a região ordenada tem 1/(m-1)! dessa integral. Integrando u obtemos
 
