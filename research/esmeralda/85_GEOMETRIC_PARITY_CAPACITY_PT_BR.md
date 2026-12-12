@@ -68,7 +68,7 @@ Se f>=a+b+e, o agrupamento dos divisores dos três menores cancela a função li
 
     limsup sup_Q N_4(n,n^c;Q)/H <= 8 log(1/(2c)).
 
-Em c=9/20 isso é 8 log(10/9)<0.843; a etapa 84 dava 16 log(20/9)>12.7 para essa parcela. A desigualdade numérica segue por série alternada de log(1+1/9), truncada após três termos (8*(1/9-1/(2*81)+1/(3*729))<0.843). Isso é uma cota de capacidade de compensação negativa, não uma cota inferior para semiprimos, nem uma prova da desigualdade global E_Q/H<2. A rugosidade da etapa 79/80 ainda está longe da faixa c>=1/3. Não pressupomos que seja possível elevar aquele corte até aqui.
+Em c=9/20 isso é 8 log(10/9)<0.843; a etapa 84 dava 16 log(20/9)>12.7 para essa parcela. A desigualdade numérica segue por série alternada de log(1+1/9), truncada após cinco termos (8*(1/9-1/(2*81)+1/(3*729)-1/(4*6561)+1/(5*59049))<0.843). Isso é uma cota de capacidade de compensação negativa, não uma cota inferior para semiprimos, nem uma prova da desigualdade global E_Q/H<2. A rugosidade da etapa 79/80 ainda está longe da faixa c>=1/3. Não pressupomos que seja possível elevar aquele corte até aqui.
 
 ## 5. Testes e alcance
 
