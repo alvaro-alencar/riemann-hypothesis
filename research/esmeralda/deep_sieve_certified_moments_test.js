@@ -7,7 +7,7 @@ function run(){
   const neg=x=>[-x[0],x[1]], sub=(x,y)=>add(x,neg(y)),mul=(x,y)=>Q(x[0]*y[0],x[1]*y[1]);
   const cmp=(x,y)=>x[0]*y[1]-x[1]*y[0], eq=(x,y)=>cmp(x,y)===0n;
   const assert=(x,s)=>{if(!x)throw Error(s)};
-  const approx=x=>Number(x[0])/Number(x[1]);
+  const approx=x=>Number(x[0]*10n**18n/x[1])/1e18;
   function norm(a,b,cs){
     let signs=[[0,1]];
     for(const c of cs)signs=signs.flatMap(([x,s])=>[[x+c,s],[x-c,-s]]);
